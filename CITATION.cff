@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when using this formalization."
+title: "Finite cluster sets for Chebyshev-root interpolation at a fixed point"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+license: Apache-2.0

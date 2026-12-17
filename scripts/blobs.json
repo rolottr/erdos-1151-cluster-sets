@@ -1,0 +1,33 @@
+{
+  "hart": {
+    "Erdos1151Formalization/Abstract.lean": "e49baf53900ccb9e1d97e87a5ac9758b3e42e7f3",
+    "Erdos1151Formalization/Basic.lean": "1472acd5142899b8b52d1571cc38d9a823b7f564",
+    "Erdos1151Formalization/ClusterSequence.lean": "9c16fa3bbd8d1e2d21721f273ff8604b81085461",
+    "Erdos1151Formalization/Main.lean": "19da7a58de6920cd81bf493c0d32b30080c4cc32",
+    "Erdos1151Formalization/Spike.lean": "28acd23535337bcb4f654ab58c4a1cb71997a20d"
+  },
+  "liu": {
+    "Erdos1151/ChebyshevAtomNormalization.lean": "69cca3238109d4113231634ca629cc80a8e7134e",
+    "Erdos1151/ChebyshevDivergence.lean": "ff44749953c953e22688708d4165b16b76c43f72",
+    "Erdos1151/ChebyshevEndpoints.lean": "9f8d81df0dfc3612f56e8d18fccc971ca17e940b",
+    "Erdos1151/ChebyshevMass.lean": "02e0b7fc948404a9e845a69b0aad160769a22b56",
+    "Erdos1151/ChebyshevMassAll.lean": "37c7e038408c123ff22c0f5f49cd7ffe796d1ea7",
+    "Erdos1151/ChebyshevNodes.lean": "b3c543cc6d94c820a8cbd05d6a85d3a2f1b8658b",
+    "Erdos1151/ChebyshevShells.lean": "e80691de7e49559930e575b2032b5b841275d713",
+    "Erdos1151/ChebyshevWeights.lean": "47677d2758cefb4b500d7713fc91984a6f6fd03b",
+    "Erdos1151/Cluster.lean": "ccdf3c2deb89a5ffdfa3a0e87c58febc3d1aefa2",
+    "Erdos1151/FiniteEvaluation.lean": "387825bd1ed64a1f483a629a6d54d4d46d1b9f4b",
+    "Erdos1151/HarmonicCounting.lean": "652cf1688d9751678431ceb7569e0201b4fde7de",
+    "Erdos1151/InterpolationOperator.lean": "343c62ae54b6bd26ffe08e2d082f566210ac75a6",
+    "Erdos1151/PrimitiveAsymptotics.lean": "aad6a18091fcddafe353888ef6d5ea004a2e7da6",
+    "Erdos1151/PrimitiveCounting.lean": "2bf13d8ce77a334933e5f9899923051ead694f60",
+    "Erdos1151/PrimitiveErrorAsymptotics.lean": "2d4d515f6f52598350e7fa3cbd365343d1bbebd1",
+    "Erdos1151/Sparse.lean": "75d2167bfafc8297270cc7b4a008d346dfbd379d",
+    "Erdos1151/StrongDivergence.lean": "44080889e17b9b145bf2248d168982de19d0d126",
+    "Erdos1151/StrongDivergenceTheorem.lean": "e9e02fd3ae3e2afff3af71bae029c20f874fa2de",
+    "Erdos1151/Tent.lean": "d16b02ab9a5eda8babdd689928a00f407711a8e0",
+    "Erdos1151/TentChebyshev.lean": "06bf5177b4aa82a8694d4caf29b920d034350600",
+    "Erdos1151/Triangular.lean": "10c58390e9e02d8398866afe20284b8014e49619",
+    "Erdos1151/Weights.lean": "b84b0a4878d08e77b21d41eaf0e766c385084709"
+  }
+}
